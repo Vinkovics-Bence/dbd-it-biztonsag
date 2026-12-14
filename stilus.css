@@ -1,0 +1,11 @@
+:root { --szin-fo: #1b3a5c; --szin-kiemel: #0b7285; --szin-hatter: #f4f7fa; }
+body { font-family: Arial, Helvetica, sans-serif; background: var(--szin-hatter); color: #212529; line-height: 1.6; }
+.navbar { background: var(--szin-fo); }
+header.hero { background: var(--szin-fo); color: #fff; padding: 60px 0; }
+h1, h2, h3 { color: var(--szin-fo); }
+header.hero h1 { color: #fff; }
+.card { border: 0; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.card-header { background: var(--szin-kiemel); color: #fff; font-weight: bold; }
+pre { background: #fff; padding: 15px; border: 1px solid #ccc; overflow-x: auto; }
+footer { background: var(--szin-fo); color: #fff; padding: 20px 0; margin-top: 40px; }
+footer a { color: #9fe3f0; }
